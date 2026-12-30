@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    overflow: hidden;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    height: 100vh;
+}
+
+
+.leftImg img {
+    width: 100%;
+    height: 100vh;
+    object-fit: center;
+    box-shadow: inset 0 0 0 2000px rgba(29, 53, 87, 0.15);
+}
+
+
+.form {
+    background-color: #dbe7f3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    background-color: #f4f8fc;
+    width: 100%;
+    padding: 50px 55px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(29, 53, 87, 0.15);
+}
+
+.card h1 {
+    color: #12294d;
+    font-size: 42px;
+    margin-bottom: 35px;
+}
+
+.line {
+    width: 90px;
+    height: 5px;
+    margin-top: 10px;
+    border-radius: 5px;
+    background: linear-gradient(to right, #1D5DC7, #84BAF6);
+    margin-bottom: 35px;
+}
+
+
+.card label {
+    display: block;
+    color: #12294d;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.inputBox {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: white;
+    border: 1px solid #c3d5e8;
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin-bottom: 25px;
+    box-shadow: 0 10px 30px rgba(29, 53, 87, 0.15);
+}
+
+.inputBox input {
+    flex-grow: 1;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    background-color: transparent;
+}
+
+.card button {
+    width: 100%;
+    padding: 16px;
+    background: linear-gradient(to right, #12294d, #3d7ac2);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 10px 30px rgba(29, 53, 87, 0.15);
+}
+
+
+.registerLink {
+    font-size: 14px;
+    text-align: center;
+    margin-top: 25px;
+    color: #12294d;
+}
+
+.registerLink a {
+    color: #3d7ac2;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    .leftImg {
+        display: none;
+    }
+
+    .card {
+        padding: 30px;
+    }
+
+    .line {
+        width: 90px;
+        height: 4px;
+    }
+}
+
+@media (max-width: 480px) {
+    .card {
+        padding: 30px 30px;
+    }
+
+    .card h1 {
+        font-size: 35px;
+        margin-bottom: 25px;
+    }
+}
