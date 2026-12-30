@@ -9,10 +9,9 @@ body {
 
 main {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr 1.2fr;
     height: 100vh;
 }
-
 
 .leftImg img {
     width: 100%;
@@ -20,7 +19,6 @@ main {
     object-fit: center;
     box-shadow: inset 0 0 0 2000px rgba(29, 53, 87, 0.15);
 }
-
 
 .form {
     background-color: #dbe7f3;
@@ -32,7 +30,7 @@ main {
 .card {
     background-color: #f4f8fc;
     width: 100%;
-    padding: 50px 55px;
+    padding: 70px 55px;
     border-radius: 25px;
     box-shadow: 0 10px 30px rgba(29, 53, 87, 0.15);
 }
@@ -51,7 +49,6 @@ main {
     background: linear-gradient(to right, #1D5DC7, #84BAF6);
     margin-bottom: 35px;
 }
-
 
 .card label {
     display: block;
@@ -93,7 +90,6 @@ main {
     box-shadow: 0 10px 30px rgba(29, 53, 87, 0.15);
 }
 
-
 .registerLink {
     font-size: 14px;
     text-align: center;
@@ -105,6 +101,38 @@ main {
     color: #3d7ac2;
     font-weight: bold;
     text-decoration: none;
+}
+
+@media (min-width: 1200px) {
+    .card {
+        padding: 50px 70px;
+    }
+
+    .card h1 {
+        font-size: 43px;
+    }
+
+    .card label {
+        font-size: 17px;
+    }
+
+    .inputBox {
+        padding: 15px 20px;
+        margin-bottom: 30px;
+    }
+
+    .inputBox input {
+        font-size: 16px;
+    }
+
+    .card button {
+        padding: 15px;
+        font-size: 18px;
+    }
+
+    .registerLink {
+        font-size: 16px;
+    }
 }
 
 @media (max-width: 768px) {
@@ -131,8 +159,4 @@ main {
         padding: 30px 30px;
     }
 
-    .card h1 {
-        font-size: 35px;
-        margin-bottom: 25px;
-    }
 }
