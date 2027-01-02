@@ -17,31 +17,42 @@
         <img src="images/signin-left.webp" class="img" alt="" />
       </section>
       <section class="form">
-        <section class="form">
-          <div class="card">
-            <h1>
-              Sign In
-              <div class="line"></div>
-            </h1>
-            <form action="exam.html">
-              <label>Email Address</label>
-              <div class="inputBox">
-                <span>✉</span>
-                <input type="email" placeholder="Enter your email address" />
-              </div>
-              <label>Password</label>
-              <div class="inputBox">
-                <span>🔒</span>
-                <input type="password" placeholder="Enter your password" />
-              </div>
-              <button type="submit">Sign In →</button>
-              <p class="registerLink">
-                Don't have an account? <a href="">Register</a>
-              </p>
-            </form>
-          </div>
-        </section>
+        <h2 class="mobileTitle">Examination System</h2>
+        <div class="lineMobile"></div>
+        <div class="card">
+          <h1>
+            Sign In
+            <div class="line"></div>
+          </h1>
+          <form action="exam.html" onsubmit="validateForm(event)">
+            <label>Email Address</label>
+            <div class="inputBox">
+              <span>✉</span>
+              <input
+                type="text"
+                id="email"
+                placeholder="Enter your email address"
+              />
+            </div>
+            <span id="emailError"></span>
+            <label>Password</label>
+            <div class="inputBox">
+              <span>🔒</span>
+              <input
+                type="password"
+                id="password"
+                placeholder="Enter your password"
+              />
+            </div>
+            <span id="passwordError"></span>
+            <button type="submit">Sign In →</button>
+            <p class="registerLink">
+              Don't have an account? <a href="">Register</a>
+            </p>
+          </form>
+        </div>
       </section>
     </main>
+    <script src="loginPage.js"></script>
   </body>
 </html>
