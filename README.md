@@ -45,21 +45,6 @@ A browser-based examination project built around a simple student journey:
 - On submission, show the student's grade and a message using their first and last name.
 - If time runs out before submission, show a timeout message using their first and last name.
 
-Example question shape:
-
-```js
-{
-  questionText: "Which word completes the sentence?",
-  answers: [
-    { answerText: "has", isCorrect: true },
-    { answerText: "have", isCorrect: false },
-    { answerText: "having", isCorrect: false }
-  ]
-}
-```
-
-> The project brief does not specify the number of questions or the exam duration; these can be agreed on by the team.
-
 ## 🛠️ Tech stack
 
 - **HTML** for the pages and form structure
